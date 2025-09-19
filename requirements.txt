@@ -1,0 +1,13 @@
+streamlit
+openai-whisper
+transformers
+torch
+numpy
+pandas
+speechrecognition
+pydub
+matplotlib
+opencv-python
+aiortc
+aiohttp
+websockets
